@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi 👋
 
-<!--
-**ba2311421-debug/ba2311421-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Health Informatics student at Qassim University.
 
-Here are some ideas to get you started:
+I'm interested in programming with Python and healthcare technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Python Programming
+- Health Informatics
+- Healthcare Technology
+- Data in Healthcare
+
+## Projects
+- Health Checker Python Scripts
+
+## Currently Learning
+- Python
+- Git & GitHub
+- Health Data Analysis
+I enjoy building simple healthcare tools using Python.
